@@ -2,10 +2,6 @@
 """
 Script de apoio - Pentest controlado SMB (Kali -> Metasploitable2)
 Uso: python3 run_attack.py <IP_DO_METASPLOITABLE>
-
-ATENCAO: execute apenas contra maquinas de laboratorio que voce tem
-autorizacao explicita para testar (ex.: Metasploitable2 em rede
-isolada/host-only). Nunca aponte isto para alvos reais.
 """
 
 import re
